@@ -54,11 +54,14 @@ Naive Bayes classification, and probability-based predictions.
 
 \## 🖥 UI Preview
 
-!\[UI Home](ui\_home.png)
+!\[UI Home](ui\_home.png)<img width="1918" height="1010" alt="ui_home" src="https://github.com/user-attachments/assets/48ea1d38-db40-4a49-8f9c-eb4844b85070" />
 
-!\[Prediction](ui\_prediction1.png)
 
-!\[Prediction](ui\_prediction2.png)
+!\[Prediction](ui\_prediction1.png)<img width="1919" height="995" alt="ui_prediction1" src="https://github.com/user-attachments/assets/6126a935-b240-4208-8a61-9a7644d10667" />
+
+
+!\[Prediction](ui\_prediction2.png)<img width="1919" height="1001" alt="ui_prediction2" src="https://github.com/user-attachments/assets/8161f643-5050-45df-80f5-0bcf41ab4bd2" />
+
 
 
 \## 🚀 How to Run the App
